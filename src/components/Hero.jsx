@@ -162,27 +162,30 @@ useEffect(() => {
             {/* Buttons */}
 
             <div className="flex flex-wrap gap-5 mt-10">
-                <a
-                  href="/public/app-release.apk"
-                  download
-                  className="
-                    px-8
-                    py-4
-                    rounded-2xl
-                    bg-orange-500
-                    hover:bg-orange-600
-                    text-black
-                    font-semibold
-                    transition-all
-                    duration-300
-                    shadow-[0_0_50px_rgba(255,176,0,0.35)]
-                    inline-flex
-                    items-center
-                    justify-center
-                  "
-                >
-                  Download App
-                </a>
+               <div className="flex flex-wrap gap-5 mt-10">
+                  <a
+                    href="https://github.com/Dhanushnofficial/daybit-web/releases/download/V1.0.1-beta/app-release.apk"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="
+                      px-8
+                      py-4
+                      rounded-2xl
+                      bg-orange-500
+                      hover:bg-orange-600
+                      text-black
+                      font-semibold
+                      transition-all
+                      duration-300
+                      shadow-[0_0_50px_rgba(255,176,0,0.35)]
+                      inline-flex
+                      items-center
+                      justify-center
+                    "
+                  >
+                    Download App
+                  </a>
+                </div>
             </div>
             {/* Stats */}
 
