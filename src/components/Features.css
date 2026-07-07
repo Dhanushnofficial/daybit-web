@@ -1,0 +1,180 @@
+
+.features-section{
+  position:relative;
+  padding:120px 30px;
+  overflow:hidden;
+  transition:.4s;
+}
+
+.dark-theme{
+  background:#050505;
+  color:white;
+}
+
+.light-theme{
+  background:#f8f6f2;
+  color:#111;
+}
+
+.features-glow{
+  position:absolute;
+  width:900px;
+  height:900px;
+  left:50%;
+  top:0;
+  transform:translateX(-50%);
+  background:rgba(255,140,0,.15);
+  filter:blur(250px);
+}
+
+.features-container{
+  max-width:1300px;
+  margin:auto;
+  position:relative;
+  z-index:2;
+}
+
+.features-header{
+  text-align:center;
+  margin-bottom:80px;
+}
+
+.features-badge{
+  display:inline-block;
+  padding:10px 20px;
+  border-radius:50px;
+  background:rgba(255,140,0,.1);
+  border:1px solid rgba(255,140,0,.3);
+  color:#ff8c00;
+}
+
+.features-header h2{
+  margin-top:25px;
+  font-size:70px;
+  font-weight:900;
+  line-height:1;
+}
+
+.features-header h2 span{
+  color:#ff8c00;
+}
+
+.features-header p{
+  max-width:700px;
+  margin:25px auto;
+  opacity:.8;
+}
+
+.features-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.card{
+  border-radius:35px;
+  padding:30px;
+  backdrop-filter:blur(20px);
+  transition:.4s;
+  overflow:hidden;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.journal-card{
+  grid-row:span 5;
+  background:rgba(255,255,255,.05);
+  border:1px solid rgba(255,255,255,.1);
+}
+
+.journal-card img{
+  width:100%;
+  height:300px;
+  object-fit:cover;
+  border-radius:20px;
+  margin-top:20px;
+}
+
+.analytics-card{
+  grid-column:span 2;
+  background:rgba(59,130,246,.08);
+  border:1px solid rgba(59,130,246,.2);
+}
+
+.memory-card{
+  grid-column:span 2;
+  background:rgba(168,85,247,.08);
+  border:1px solid rgba(168,85,247,.2);
+}
+
+.memory-card img{
+  width:100%;
+  height:160px;
+  object-fit:cover;
+  border-radius:20px;
+  margin-top:15px;
+}
+
+.task-card{
+  background:rgba(34,197,94,.08);
+  border:1px solid rgba(34,197,94,.2);
+}
+
+.privacy-card{
+  background:rgba(6,182,212,.08);
+  border:1px solid rgba(6,182,212,.2);
+}
+
+.stats{
+  display:flex;
+  gap:30px;
+  margin-top:20px;
+}
+
+.stats h4,
+.analytics-stats h4{
+  font-size:40px;
+  color:#ff8c00;
+}
+
+.analytics-stats{
+  display:flex;
+  gap:40px;
+  margin-top:25px;
+}
+
+.progress{
+  width:100%;
+  height:10px;
+  border-radius:50px;
+  background:#222;
+  margin-top:20px;
+}
+
+.progress-fill{
+  width:85%;
+  height:100%;
+  background:#22c55e;
+  border-radius:50px;
+}
+
+@media(max-width:900px){
+
+  .features-grid{
+    grid-template-columns:1fr;
+  }
+
+  .journal-card,
+  .analytics-card,
+  .memory-card{
+    grid-column:auto;
+    grid-row:auto;
+   
+  }
+
+  .features-header h2{
+    font-size:45px;
+  }
+}
